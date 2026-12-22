@@ -62,3 +62,4 @@ Adopt one habit from day one: always cut before you boost, and keep a hard rule 
 Waves and Renaissance are trademarks of Waves Audio Ltd. This page is an independent, unofficial write-up and is not affiliated with or endorsed by the vendor. Product names are used for identification only.
 
 <!-- m:34e6b375d7 -->
+
